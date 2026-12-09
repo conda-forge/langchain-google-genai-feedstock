@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: langchain-google-genai
-  version: "4.5.4"
+  version: "4.6.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/langchain_google_genai-${{ version }}.tar.gz
-  sha256: ec2c904a57c008aedac60ed0ebec48f0b5f7fd8a016fb421f45777d673cc98b8
+  sha256: dafaa7bef5bdf0f2ae2467c9f4c5338b6afabf67c2c6381145580bc5c66f840b
 
 build:
   number: 0
