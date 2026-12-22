@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: langchain-google-genai
-  version: "4.6.0"
+  version: "4.6.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/langchain_google_genai-${{ version }}.tar.gz
-  sha256: dafaa7bef5bdf0f2ae2467c9f4c5338b6afabf67c2c6381145580bc5c66f840b
+  sha256: 45464292673e5a7052188c7938a278222018554de2b084df27b3a92d81909e35
 
 build:
   number: 0
@@ -24,8 +24,8 @@ requirements:
     - pip
   run:
     - python >=${{ python_min }},<4.0
-    - langchain-core >=1.8.4,<2.0.0
-    - google-genai >=3.3.0
+    - langchain-core >=1.9.4,<2.0.0
+    - google-genai >=3.7.0
     - pydantic >=2.0.0
     - filetype >=1.2.0
 tests:
